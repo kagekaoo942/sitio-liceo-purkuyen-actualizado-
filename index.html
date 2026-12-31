@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liceo [Nombre del Liceo]</title>
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+
+    <header>
+        <img class="logo-liceo" src="IMG/Captura%20de%20pantalla%202026-12-31%20112452.png" alt="Escudo del Centro Educacional Purkuyén">
+        <div class="encabezado-texto">
+            <span class="encabezado-etiqueta">CENTRO EDUCACIONAL</span>
+            <h1>Liceo [Nombre del Liceo]</h1>
+            <p>[Lema del liceo o breve subtítulo institucional]</p>
+        </div>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú de secciones">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <button class="menu-backdrop" type="button" aria-label="Cerrar menú de secciones" hidden></button>
+    <nav id="menu-principal" aria-label="Secciones del sitio" aria-hidden="true" inert hidden>
+        <div class="menu-heading">
+            <h2>Secciones</h2>
+            <button class="menu-close" type="button">Cerrar</button>
+        </div>
+        <ul>
+            <li><a href="#introduccion">Introducción</a></li>
+            <li><a href="#carreras">Carreras</a></li>
+            <li><a href="#vida-escolar">Vida Escolar</a></li>
+            <li><a href="#mision-vision">Misión y Visión</a></li>
+            <li><a href="#historia">Reseña Histórica</a></li>
+            <li><a href="#himno">Himno</a></li>
+            <li><a href="#infraestructura">Infraestructura</a></li>
+            <li><a href="#galeria">Galería de fotos</a></li>
+            <li><a href="#reglamentos">Reglamentos</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!-- 1. INTRODUCCIÓN -->
+        <section id="introduccion" class="portada">
+            <p class="portada-etiqueta">BIENVENIDOS A NUESTRA COMUNIDAD</p>
+            <h2>Un lugar para aprender y crecer</h2>
+            <p>
+                Bienvenido al sitio oficial del Liceo [Nombre del Liceo]. Escribe aquí un párrafo de presentación 
+                dando la bienvenida a estudiantes, apoderados y comunidad educativa, destacando el enfoque formativo 
+                de la institución.
+            </p>
+            <a class="portada-enlace" href="#carreras">Conoce nuestra oferta educativa</a>
+        </section>
+
+        <!-- 2. INFORMACIÓN DE LAS CARRERAS -->
+        <section id="carreras">
+            <h2>Carreras que se Imparten</h2>
+            <p>Conoce nuestra oferta académica y especialidades técnico-profesionales o científico-humanistas:</p>
+            <div class="grid">
+                <div class="card">
+                    <h3>Carrera / Especialidad 1</h3>
+                    <p>Breve descripción del perfil de egreso, asignaturas principales y campo laboral.</p>
+                </div>
+                <div class="card">
+                    <h3>Carrera / Especialidad 2</h3>
+                    <p>Breve descripción del perfil de egreso, asignaturas principales y campo laboral.</p>
+                </div>
+                <div class="card">
+                    <h3>Carrera / Especialidad 3</h3>
+                    <p>Breve descripción del perfil de egreso, asignaturas principales y campo laboral.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. VIDA ESCOLAR -->
+        <section id="vida-escolar">
+            <h2>Vida Escolar</h2>
+            <p>
+                Describe aquí las actividades extracurriculares, talleres deportivos, artísticos, centro de estudiantes, 
+                salidas pedagógicas y celebraciones institucionales.
+            </p>
+            <div class="grid">
+                <div class="card">
+                    <h3>Talleres y Deportes</h3>
+                    <p>Descripción de los talleres disponibles durante el año escolar.</p>
+                </div>
+                <div class="card">
+                    <h3>Actividades Culturales</h3>
+                    <p>Aniversarios, actos cívicos, ferias científicas y muestras artísticas.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. MISIÓN Y VISIÓN -->
+        <section id="mision-vision">
+            <h2>Misión y Visión</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Misión</h3>
+                    <p>Escribe aquí la misión oficial del liceo: su propósito actual y cómo forma a sus estudiantes.</p>
+                </div>
+                <div class="card">
+                    <h3>Visión</h3>
+                    <p>Escribe aquí la visión del liceo: hacia dónde se proyecta la institución en el futuro.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. RESEÑA HISTÓRICA -->
+        <section id="historia">
+            <h2>Reseña Histórica</h2>
+            <p>
+                [Año de fundación] - Cuenta aquí los orígenes del liceo, hitos importantes, cambios de sede o 
+                especialidades, y su aporte histórico a la comuna o región.
+            </p>
+        </section>
+
+        <!-- 6. HIMNO DEL LICEO -->
+        <section id="himno">
+            <h2>Himno del Liceo</h2>
+            <p style="text-align: center; margin-bottom: 1rem;">
+                <strong>Letra:</strong> [Nombre del autor] &nbsp;|&nbsp; <strong>Música:</strong> [Nombre del compositor]
+            </p>
+            <div class="himno-letra">
+                <strong>Coro</strong>
+                [Verso 1 del coro]
+                [Verso 2 del coro]
+                [Verso 3 del coro]
+                [Verso 4 del coro]
+
+                <strong>I Estrofa</strong>
+                [Verso 1]
+                [Verso 2]
+                [Verso 3]
+                [Verso 4]
+            </div>
+        </section>
+
+        <!-- 7. INFRAESTRUCTURA -->
+        <section id="infraestructura">
+            <h2>Infraestructura</h2>
+            <p>Espacios y recursos con los que cuenta nuestro establecimiento para el aprendizaje:</p>
+            <div class="grid">
+                <div class="card">
+                    <h3>Salas y Talleres</h3>
+                    <p>Descripción de las aulas y equipamiento técnico.</p>
+                </div>
+                <div class="card">
+                    <h3>Biblioteca / CRA</h3>
+                    <p>Espacio de lectura, estudio y computadores.</p>
+                </div>
+                <div class="card">
+                    <h3>Gimnasio y Patios</h3>
+                    <p>Áreas de recreación y práctica deportiva.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERÍA DE FOTOS -->
+        <section id="galeria">
+            <h2>Galería de fotos</h2>
+            <p>Momentos y espacios de nuestra comunidad educativa.</p>
+            <div class="grid galeria">
+                <figure class="foto-item">
+                    <div class="foto-placeholder" role="img" aria-label="Espacio reservado para una fotografía">Agregar fotografía</div>
+                    <figcaption>Actividades de la comunidad</figcaption>
+                </figure>
+                <figure class="foto-item">
+                    <div class="foto-placeholder" role="img" aria-label="Espacio reservado para una fotografía">Agregar fotografía</div>
+                    <figcaption>Vida escolar</figcaption>
+                </figure>
+                <figure class="foto-item">
+                    <div class="foto-placeholder" role="img" aria-label="Espacio reservado para una fotografía">Agregar fotografía</div>
+                    <figcaption>Espacios del liceo</figcaption>
+                </figure>
+                <figure class="foto-item">
+                    <div class="foto-placeholder" role="img" aria-label="Espacio reservado para una fotografía">Agregar fotografía</div>
+                    <figcaption>Talleres y encuentros</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- 8. REGLAMENTOS -->
+        <section id="reglamentos">
+            <h2>Reglamentos y Documentos</h2>
+            <ul class="lista-reglamentos">
+                <li>
+                    <span>Reglamento Interno de Convivencia Escolar (RICE)</span>
+                    <a href="#" class="btn">Ver / Descargar PDF</a>
+                </li>
+                <li>
+                    <span>Reglamento de Evaluación y Promoción</span>
+                    <a href="#" class="btn">Ver / Descargar PDF</a>
+                </li>
+                <li>
+                    <span>Protocolo de Actuación y Seguridad Escolar</span>
+                    <a href="#" class="btn">Ver / Descargar PDF</a>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>&copy; 2026 Liceo [Nombre del Liceo] - Todos los derechos reservados.</p>
+        <p>Dirección: [Dirección completa] | Teléfono: [+56 X XXXX XXXX] | Correo: [contacto@liceo.cl]</p>
+    </footer>
+
+    <script src="static/js/menu.js"></script>
+</body>
+</html>
